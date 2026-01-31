@@ -1,0 +1,95 @@
+body {
+    background-image: url("Sudoku Iphone Wallpaper.jpg"); 
+    background-repeat: no-repeat;              
+    background-size: cover;                  
+    background-attachment: fixed;             
+    background-color: #bc42ae;   
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+#welcome {
+    background-color: white;  
+    padding: 20px;
+    margin: 50px auto; 
+    width: 80%; 
+    max-width: 600px;   
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.hidden {
+    display: none;
+}
+
+#welcome, #game {
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+#sudoku-grid {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+}
+
+
+td {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+}
+
+input {
+    width: 100%;
+    height: 100%;
+    font-size: 22px;
+    text-align: center;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+
+tr:nth-child(3n) td {
+    border-bottom: 3px solid black;
+}
+
+td:nth-child(3n) {
+    border-right: 3px solid black;
+}
+
+tr:first-child td {
+    border-top: 3px solid black;
+}
+
+td:first-child {
+    border-left: 3px solid black;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.game-buttons {
+    display: flex;
+    gap: 15px;
+}

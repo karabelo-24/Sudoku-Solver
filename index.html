@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<head>
+=
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WELCOME PAGE -->
+<div id="welcome">
+    <h1 style="font-size: 50px;">Welcome to Sudoku Solver</h1>
+
+    <p style="font-size: 30px;"><strong>Rules:</strong></p>
+    <ul style="list-style: none; padding: 0;">
+        <li style="font-size: 20px;">Enter numbers from 1-9</li>
+        <li style="font-size: 20px;">No duplicate numbers in a row, column, or a 3×3 box</li>
+        <li style="font-size: 20px;">You may leave cells empty</li>
+    </ul>
+
+    <button onclick="startGame()"><b>Start</b></button>
+</div>
+
+<!-- SUDOKU PAGE -->
+<div id="game" class="hidden">
+    <h1 style="font-size: 50px;color: rgb(227, 5, 5);">Sudoku Board</h1>
+
+    <div class="game-container">
+        <div id="sudoku-grid">
+            <table id="sudoku-table">
+                <tbody>
+                
+                </tbody>
+            </table>
+        </div>
+
+    <div class="game-buttons">
+        <button onclick="solveSudoku()"><b>Solve</b></button>
+        <button onclick="clearBoard()"><b>Clear Board</b></button>
+        <button onclick="goBack()"><b>Back</b></button>
+    </div>
+
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
